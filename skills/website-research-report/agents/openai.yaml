@@ -1,0 +1,4 @@
+interface:
+  display_name: "Website Research Report"
+  short_description: "Research reports for websites"
+  default_prompt: "Analyze this website for education and research purposes and produce a structured research report."

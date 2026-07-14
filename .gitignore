@@ -1,0 +1,8 @@
+.env
+.env.*
+*.pem
+*.key
+*credentials*
+*secret*
+__pycache__/
+.DS_Store
