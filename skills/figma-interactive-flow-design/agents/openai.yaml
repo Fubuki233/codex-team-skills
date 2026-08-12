@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma Interactive Flow Design"
+  short_description: "Audit and complete reusable Figma interaction flows"
+  default_prompt: "Use $figma-interactive-flow-design to audit and complete this Figma product flow with reusable components and verifiable interactions."

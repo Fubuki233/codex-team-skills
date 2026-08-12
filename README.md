@@ -13,7 +13,7 @@ cp -a codex-team-skills/skills/* ~/.codex/skills/
 
 ## 范围与来源
 
-- 本仓库包含 26 个非系统 skills。
+- 本仓库包含 12 个非系统 skills。
 - Codex 内置的 `.system` skills 未纳入公开仓库。
 - 部分目录包含独立的许可证或上游说明；使用和再分发时请遵守对应文件。
 - 未附带许可证的目录不授予额外的再许可权。
